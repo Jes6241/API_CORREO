@@ -1,0 +1,5 @@
+target/
+correo-secreto.properties
+.idea/
+.vscode/
+*.iml
